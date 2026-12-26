@@ -34,6 +34,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.
 	Answer the question above first.
+	App bundle ID (for example com.apple.TextEdit)
 	App client closed.
 	App client exited ({status}). Check the guest address, sign-in and application name.
 	App windows
@@ -55,6 +56,7 @@
 	Automatic snapshots
 	Back
 	Back to console
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.
 	Back to this computer
 	Before updates
 	Boot installer uses the attached ISO and writable disk.
@@ -116,6 +118,7 @@
 	Copy the remaining commands
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.
 	Copying the virtual disk…
+	Could not open the guest app window.
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.
 	Create an empty disk now and attach an installer later. The machine will stay powered off.
 	Create an encrypted disk
@@ -193,6 +196,7 @@
 	Guest CPU activity
 	Guest account
 	Guest agent
+	Guest app
 	Guest app windows
 	Guest host or IPv4 address
 	Guest label
@@ -231,6 +235,7 @@
 	Inspect a virtual appliance
 	Inspect appliance
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.
 	Install command
 	Installation
 	Installer file
@@ -459,6 +464,7 @@
 	Source code offer
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.
 	Start VM boots from this disk and keeps changes.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.
 	Start from ISO
 	Start in background
 	Start in background (no console)
@@ -517,6 +523,7 @@
 	Trusted Platform Module
 	Try again
 	Turn off
+	Turn off Hold pointer in guest to use a Mac app window.
 	Turn on Remote Login (SSH) in the guest
 	Type clipboard text
 	Type text
@@ -528,6 +535,7 @@
 	Use BoxCraft on another computer over SSH.
 	Use Linux guest
 	Use Windows guest
+	Use macOS guest
 	Use the default library
 	Use up to 256 characters on one line. Leave it empty to clear the description.
 	VDI disk (.vdi)
@@ -547,6 +555,8 @@
 	Virtualization available
 	Virtualization unavailable
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.
+	Waiting for a matching guest display size.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.
 	What an import does
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.
@@ -560,5 +570,6 @@
 	ZIP archive
 	lab-a
 	macOS from Apple
+	macOS guest
 	macOS restore image
 	user@host or SSH alias

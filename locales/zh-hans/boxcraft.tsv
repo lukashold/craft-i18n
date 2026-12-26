@@ -46,6 +46,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	先前的磁盘创建已中断。恢复现有磁盘即可重新挂接，无需启动虚拟机。
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	空磁盘由客户机自行分区和格式化。虚拟机关机时添加或移除会立即生效。移除磁盘会永久删除其文件，必须先删除包含它的快照。64 位虚拟机支持 3 块数据磁盘，32 位或使用 IDE 磁盘控制器的虚拟机支持 1 块。离线快照和克隆包含已挂接的数据磁盘，设备导出则不包含。
 	Answer the question above first.	请先回答上面的问题。
+	App bundle ID (for example com.apple.TextEdit)	应用包 ID（例如 com.apple.TextEdit）
 	App client closed.	应用客户端已关闭。
 	App client exited ({status}). Check the guest address, sign-in and application name.	应用客户端已退出（{status}）。请检查客户机地址、登录信息和应用名称。
 	App windows	应用窗口
@@ -67,6 +68,7 @@
 	Automatic snapshots	自动快照
 	Back	返回
 	Back to console	返回控制台
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	返回控制台会隐藏应用视图。选择“应用窗口”可再次显示。关闭单独的窗口会断开辅助程序。
 	Back to this computer	返回此计算机
 	Before updates	更新前
 	Boot installer uses the attached ISO and writable disk.	安装程序使用已连接的 ISO 和可写磁盘。
@@ -128,6 +130,7 @@
 	Copy the remaining commands	复制剩余命令
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	将虚拟磁盘和虚拟机设置复制到独立虚拟机。端口转发规则、共享文件夹和 TPM 状态留在原虚拟机。
 	Copying the virtual disk…	正在复制虚拟磁盘…
+	Could not open the guest app window.	无法打开客户机应用窗口。
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	创建虚拟机、下载操作系统，或导入 VirtualBox 或 VMware 虚拟机。
 	Create an empty disk now and attach an installer later. The machine will stay powered off.	现在创建空磁盘，稍后连接安装程序。虚拟机将保持关机。
 	Create an encrypted disk	创建加密磁盘
@@ -205,6 +208,7 @@
 	Guest CPU activity	客户机 CPU 活动
 	Guest account	客户机账户
 	Guest agent	客户机代理
+	Guest app	客户机应用
 	Guest app windows	客户机应用窗口
 	Guest host or IPv4 address	客户机主机名或 IPv4 地址
 	Guest label	客户机标签
@@ -243,6 +247,7 @@
 	Inspect a virtual appliance	检查虚拟设备
 	Inspect appliance	检查虚拟设备
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	请在两台计算机上安装 Xpra。先验证 SSH 主机密钥并配置密钥登录。将应用留空可连接到单个现有会话。
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	在客户机中安装 boxcraft-window 并验证 SSH 密钥登录。请使用此控制台对应的客户机。视图显示主显示器上的前台窗口，包括遮挡它的内容。
 	Install command	安装命令
 	Installation	安装
 	Installer file	安装文件
@@ -471,6 +476,7 @@
 	Source code offer	源代码提供
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA 适用于没有 VirtIO 显示驱动的客户机。让客户机适应窗口需要 VirtIO。Automatic 为 64 位客户机选择 VirtIO，为 32 位选择 Standard VGA。VirtIO 3D 在本机 GPU 上绘制客户机的 OpenGL，第二个 3D 选项还支持 Vulkan。设置在下次启动时生效。
 	Start VM boots from this disk and keeps changes.	启动虚拟机将从此磁盘启动并保留更改。
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	启动 XQuartz 并安装 Homebrew FreeRDP 3。输入已发布应用的别名，去掉前面的斜杠。
 	Start from ISO	从 ISO 启动
 	Start in background	在后台启动
 	Start in background (no console)	在后台启动（无控制台）
@@ -529,6 +535,7 @@
 	Trusted Platform Module	可信平台模块
 	Try again	重试
 	Turn off	关机
+	Turn off Hold pointer in guest to use a Mac app window.	请关闭“将指针保持在客户机中”以使用 Mac 应用窗口。
 	Turn on Remote Login (SSH) in the guest	在客户机中启用远程登录 (SSH)
 	Type clipboard text	输入剪贴板文本
 	Type text	输入文本
@@ -540,6 +547,7 @@
 	Use BoxCraft on another computer over SSH.	通过 SSH 在另一台计算机上使用 BoxCraft。
 	Use Linux guest	使用 Linux 客户机
 	Use Windows guest	使用 Windows 客户机
+	Use macOS guest	使用 macOS 客户机
 	Use the default library	使用默认库
 	Use up to 256 characters on one line. Leave it empty to clear the description.	在一行中最多使用 256 个字符。留空可清除描述。
 	VDI disk (.vdi)	VDI 磁盘 (.vdi)
@@ -559,6 +567,8 @@
 	Virtualization available	虚拟化可用
 	Virtualization unavailable	虚拟化不可用
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	请等待客户机窗口出现。您可以最小化 BoxCraft 或返回控制台继续工作。
+	Waiting for a matching guest display size.	正在等待匹配的客户机显示尺寸。
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	正在等待 Mac 应用。请检查客户机辅助程序，并在控制台中将应用置于前台。
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	正在等待 SSH 主机… 返回此计算机不会取消请求。
 	What an import does	导入的作用
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	下次从磁盘启动时客户机硬件时钟的读数。UTC 适合 Linux 客户机，Windows 客户机期望主机本地时间。恢复暂停的客户机时，若其运行 qemu-guest-agent，BoxCraft 会用本机时间设置其时钟，否则会提示。无法检测主机睡眠，请在睡眠后运行 boxcraft-cli sync-time。
@@ -572,5 +582,6 @@
 	ZIP archive	ZIP 归档
 	lab-a	lab-a
 	macOS from Apple	Apple 的 macOS
+	macOS guest	macOS 客户机
 	macOS restore image	macOS 恢复映像
 	user@host or SSH alias	user@host 或 SSH 别名

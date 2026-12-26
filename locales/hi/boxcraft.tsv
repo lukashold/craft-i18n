@@ -46,6 +46,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	पहले डिस्क बनाना बाधित हुआ था। मौजूदा डिस्क पुनर्प्राप्त करके मशीन शुरू किए बिना फिर जोड़ें।
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	खाली डिस्क जिसे अतिथि स्वयं विभाजित और फ़ॉर्मैट करता है। मशीन बंद होने पर जोड़ना या हटाना तुरंत होता है। डिस्क हटाने से उसकी फ़ाइल स्थायी रूप से मिटती है और पहले उसे शामिल करने वाले स्नैपशॉट हटाने होते हैं। 64-बिट मशीन 3 डेटा डिस्क लेती है और 32-बिट या IDE डिस्क कंट्रोलर वाली मशीन 1 लेती है। ऑफ़लाइन स्नैपशॉट और क्लोन जुड़ी डेटा डिस्क शामिल करते हैं, अप्लायंस निर्यात नहीं।
 	Answer the question above first.	पहले ऊपर दिए प्रश्न का उत्तर दें।
+	App bundle ID (for example com.apple.TextEdit)	ऐप बंडल ID (जैसे com.apple.TextEdit)
 	App client closed.	ऐप क्लाइंट बंद हुआ।
 	App client exited ({status}). Check the guest address, sign-in and application name.	ऐप क्लाइंट बंद हुआ ({status})। गेस्ट का पता, साइन-इन और ऐप का नाम जाँचें।
 	App windows	ऐप विंडो
@@ -67,6 +68,7 @@
 	Automatic snapshots	स्वचालित स्नैपशॉट
 	Back	वापस
 	Back to console	कंसोल पर लौटें
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	कंसोल पर लौटने से ऐप दृश्य छिपता है। फिर दिखाने के लिए ऐप विंडो चुनें। अलग विंडो बंद करने से हेल्पर डिस्कनेक्ट होता है।
 	Back to this computer	इस कंप्यूटर पर लौटें
 	Before updates	अपडेट से पहले
 	Boot installer uses the attached ISO and writable disk.	इंस्टॉलर जुड़ी ISO और लिखने योग्य डिस्क इस्तेमाल करता है।
@@ -128,6 +130,7 @@
 	Copy the remaining commands	बाकी कमांड कॉपी करें
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	वर्चुअल डिस्क और मशीन सेटिंग्स को स्वतंत्र मशीन में कॉपी करता है। पोर्ट फ़ॉरवर्डिंग नियम, साझा फ़ोल्डर और TPM स्थिति मूल मशीन के साथ रहते हैं।
 	Copying the virtual disk…	वर्चुअल डिस्क कॉपी हो रही है…
+	Could not open the guest app window.	गेस्ट ऐप विंडो नहीं खुल सकी।
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	मशीन बनाएँ, ऑपरेटिंग सिस्टम डाउनलोड करें या VirtualBox या VMware से मशीन लाएँ।
 	Create an empty disk now and attach an installer later. The machine will stay powered off.	अभी खाली डिस्क बनाएँ और बाद में इंस्टॉलर जोड़ें। मशीन बंद रहेगी।
 	Create an encrypted disk	एन्क्रिप्टेड डिस्क बनाएँ
@@ -206,6 +209,7 @@
 	Guest CPU activity	गेस्ट CPU गतिविधि
 	Guest account	गेस्ट खाता
 	Guest agent	गेस्ट एजेंट
+	Guest app	गेस्ट ऐप
 	Guest app windows	गेस्ट ऐप विंडो
 	Guest host or IPv4 address	गेस्ट होस्ट या IPv4 पता
 	Guest label	गेस्ट लेबल
@@ -244,6 +248,7 @@
 	Inspect a virtual appliance	वर्चुअल अप्लायंस जाँचें
 	Inspect appliance	वर्चुअल अप्लायंस जाँचें
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	दोनों कंप्यूटरों पर Xpra इंस्टॉल करें। पहले SSH होस्ट कुंजी जाँचें और कुंजी से साइन-इन कॉन्फ़िगर करें। किसी एक मौजूदा सेशन से जुड़ने के लिए ऐप खाली छोड़ें।
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	गेस्ट में boxcraft-window इंस्टॉल करें और SSH कुंजी से साइन-इन जाँचें। इसी कंसोल वाला गेस्ट इस्तेमाल करें। मुख्य डिस्प्ले की सामने वाली विंडो और उसे ढकने वाली चीज़ें भी दिखाई जाती हैं।
 	Install command	इंस्टॉल कमांड
 	Installation	इंस्टॉलेशन
 	Installer file	इंस्टॉलर फ़ाइल
@@ -472,6 +477,7 @@
 	Source code offer	स्रोत कोड प्रस्ताव
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	VirtIO डिस्प्ले ड्राइवर के बिना अतिथियों के लिए Standard VGA संगत विकल्प है। अतिथि को विंडो के अनुसार बदलने के लिए VirtIO चाहिए। Automatic में 64-बिट अतिथि को VirtIO और 32-बिट को Standard VGA मिलता है। VirtIO 3D इस कंप्यूटर के GPU पर अतिथि का OpenGL और दूसरे 3D विकल्प से Vulkan बनाता है। सेटिंग अगली शुरुआत पर लागू होती है।
 	Start VM boots from this disk and keeps changes.	VM शुरू करने पर यह डिस्क बूट होती है और बदलाव सुरक्षित रहते हैं।
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	XQuartz शुरू करें और Homebrew से FreeRDP 3 इंस्टॉल करें। प्रकाशित ऐप का उपनाम शुरुआती स्लैश के बिना दर्ज करें।
 	Start from ISO	ISO से शुरू करें
 	Start in background	बैकग्राउंड में शुरू करें
 	Start in background (no console)	बैकग्राउंड में शुरू करें (बिना कंसोल)
@@ -530,6 +536,7 @@
 	Trusted Platform Module	ट्रस्टेड प्लेटफ़ॉर्म मॉड्यूल
 	Try again	फिर कोशिश करें
 	Turn off	बंद करें
+	Turn off Hold pointer in guest to use a Mac app window.	Mac ऐप विंडो इस्तेमाल करने के लिए गेस्ट में पॉइंटर रखने का विकल्प बंद करें।
 	Turn on Remote Login (SSH) in the guest	गेस्ट में रिमोट लॉगिन (SSH) चालू करें
 	Type clipboard text	क्लिपबोर्ड टेक्स्ट टाइप करें
 	Type text	टेक्स्ट टाइप करें
@@ -541,6 +548,7 @@
 	Use BoxCraft on another computer over SSH.	SSH से दूसरे कंप्यूटर पर BoxCraft इस्तेमाल करें।
 	Use Linux guest	Linux गेस्ट इस्तेमाल करें
 	Use Windows guest	Windows गेस्ट इस्तेमाल करें
+	Use macOS guest	macOS गेस्ट इस्तेमाल करें
 	Use the default library	डिफ़ॉल्ट लाइब्रेरी इस्तेमाल करें
 	Use up to 256 characters on one line. Leave it empty to clear the description.	एक पंक्ति में अधिकतम 256 वर्ण रखें। विवरण मिटाने के लिए खाली छोड़ें।
 	VDI disk (.vdi)	VDI डिस्क (.vdi)
@@ -560,6 +568,8 @@
 	Virtualization available	वर्चुअलाइज़ेशन उपलब्ध है
 	Virtualization unavailable	वर्चुअलाइज़ेशन उपलब्ध नहीं है
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	गेस्ट की विंडो दिखने तक प्रतीक्षा करें। आप BoxCraft को छोटा कर सकते हैं या कंसोल पर लौटकर काम जारी रख सकते हैं।
+	Waiting for a matching guest display size.	मेल खाते गेस्ट डिस्प्ले आकार की प्रतीक्षा है।
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Mac ऐप की प्रतीक्षा है। गेस्ट हेल्पर जाँचें और कंसोल में ऐप को सामने लाएँ।
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	SSH होस्ट की प्रतीक्षा है… इस कंप्यूटर पर लौटने से अनुरोध रद्द नहीं होता।
 	What an import does	आयात क्या करता है
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	अगली डिस्क बूट पर अतिथि की हार्डवेयर घड़ी का समय। UTC Linux के लिए उपयुक्त है। Windows अतिथि होस्ट का स्थानीय समय अपेक्षित करते हैं। रोके गए अतिथि को फिर चलाने पर BoxCraft उसकी घड़ी इस कंप्यूटर से सेट करता है यदि qemu-guest-agent चलता है और नहीं होने पर बताता है। होस्ट स्लीप का पता नहीं चलता: बाद में boxcraft-cli sync-time चलाएँ।
@@ -573,5 +583,6 @@
 	ZIP archive	ZIP आर्काइव
 	lab-a	lab-a
 	macOS from Apple	Apple का macOS
+	macOS guest	macOS गेस्ट
 	macOS restore image	macOS रीस्टोर इमेज
 	user@host or SSH alias	user@host या SSH उपनाम

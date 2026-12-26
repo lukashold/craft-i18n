@@ -46,6 +46,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	Se interrumpió una creación de disco anterior. Recupere el disco existente para volver a adjuntarlo sin iniciar la máquina.
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	Un disco vacío que el invitado particiona y formatea. Añadirlo o quitarlo ocurre de inmediato con la máquina apagada. Quitar un disco elimina su archivo para siempre y requiere borrar primero las instantáneas que lo incluyen. Una máquina de 64 bits admite 3 discos de datos y una de 32 bits o con controlador IDE admite 1. Las instantáneas sin conexión y los clones incluyen los discos de datos adjuntos; las exportaciones de appliances no.
 	Answer the question above first.	Responda primero a la pregunta anterior.
+	App bundle ID (for example com.apple.TextEdit)	ID del paquete de la app (por ejemplo, com.apple.TextEdit)
 	App client closed.	Cliente de aplicaciones cerrado.
 	App client exited ({status}). Check the guest address, sign-in and application name.	El cliente de aplicaciones terminó ({status}). Compruebe la dirección del invitado, el inicio de sesión y el nombre de la aplicación.
 	App windows	Ventanas de aplicaciones
@@ -67,6 +68,7 @@
 	Automatic snapshots	Instantáneas automáticas
 	Back	Atrás
 	Back to console	Volver a la consola
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	Volver a la consola oculta la vista de la app. Elija Ventanas de aplicaciones para mostrarla de nuevo. Cerrar la ventana independiente desconecta el asistente.
 	Back to this computer	Volver a este equipo
 	Before updates	Antes de las actualizaciones
 	Boot installer uses the attached ISO and writable disk.	El instalador usa la ISO conectada y el disco escribible.
@@ -128,6 +130,7 @@
 	Copy the remaining commands	Copiar los comandos restantes
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	Copia los discos virtuales y ajustes a una máquina independiente. Las reglas de redirección de puertos, carpetas compartidas y estado TPM permanecen en el original.
 	Copying the virtual disk…	Copiando disco virtual…
+	Could not open the guest app window.	No se pudo abrir la ventana de la app del invitado.
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	Cree una máquina, descargue un sistema operativo o incorpore una máquina de VirtualBox o VMware.
 	Create an empty disk now and attach an installer later. The machine will stay powered off.	Cree ahora un disco vacío y conecte un instalador más tarde. La máquina permanecerá apagada.
 	Create an encrypted disk	Crear un disco cifrado
@@ -205,6 +208,7 @@
 	Guest CPU activity	Actividad de CPU del invitado
 	Guest account	Cuenta del invitado
 	Guest agent	Agente del invitado
+	Guest app	Aplicación del invitado
 	Guest app windows	Ventanas de aplicaciones del invitado
 	Guest host or IPv4 address	Host o dirección IPv4 del invitado
 	Guest label	Etiqueta del invitado
@@ -243,6 +247,7 @@
 	Inspect a virtual appliance	Inspeccionar un dispositivo virtual
 	Inspect appliance	Inspeccionar dispositivo virtual
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	Instale Xpra en ambos equipos. Primero verifique la clave del anfitrión SSH y configure el acceso con clave. Deje la aplicación vacía para conectar con una única sesión existente.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	Instale boxcraft-window en el invitado y verifique el acceso con clave SSH. Use el mismo invitado que esta consola. Se muestra la ventana frontal de la pantalla principal, incluido todo lo que la cubra.
 	Install command	Comando de instalación
 	Installation	Instalación
 	Installer file	Archivo de instalación
@@ -471,6 +476,7 @@
 	Source code offer	Oferta de código fuente
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	VGA estándar es compatible con invitados sin controlador de pantalla VirtIO. Ajustar invitado a ventana requiere VirtIO. Automático asigna VirtIO a invitados de 64 bits y VGA estándar a los de 32 bits. VirtIO 3D dibuja OpenGL del invitado y Vulkan con la segunda opción 3D en una GPU de este equipo. Se aplica al próximo arranque.
 	Start VM boots from this disk and keeps changes.	Iniciar VM arranca desde este disco y conserva los cambios.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	Inicie XQuartz e instale FreeRDP 3 de Homebrew. Introduzca el alias de la app publicada sin las barras iniciales.
 	Start from ISO	Iniciar desde ISO
 	Start in background	Iniciar en segundo plano
 	Start in background (no console)	Iniciar en segundo plano (sin consola)
@@ -529,6 +535,7 @@
 	Trusted Platform Module	Módulo de plataforma segura
 	Try again	Reintentar
 	Turn off	Apagar
+	Turn off Hold pointer in guest to use a Mac app window.	Desactive Mantener puntero en el invitado para usar una ventana de app de Mac.
 	Turn on Remote Login (SSH) in the guest	Activar inicio remoto (SSH) en el invitado
 	Type clipboard text	Escribir texto del portapapeles
 	Type text	Escribir texto
@@ -540,6 +547,7 @@
 	Use BoxCraft on another computer over SSH.	Use BoxCraft en otro equipo mediante SSH.
 	Use Linux guest	Usar invitado Linux
 	Use Windows guest	Usar invitado Windows
+	Use macOS guest	Usar invitado macOS
 	Use the default library	Usar biblioteca predeterminada
 	Use up to 256 characters on one line. Leave it empty to clear the description.	Use hasta 256 caracteres en una línea. Déjelo vacío para borrar la descripción.
 	VDI disk (.vdi)	Disco VDI (.vdi)
@@ -559,6 +567,8 @@
 	Virtualization available	Virtualización disponible
 	Virtualization unavailable	Virtualización no disponible
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Espere a que aparezcan las ventanas del invitado. Puede minimizar BoxCraft o volver a la consola y seguir trabajando.
+	Waiting for a matching guest display size.	Esperando un tamaño de pantalla del invitado compatible.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Esperando la app de Mac. Compruebe el asistente del invitado y lleve la app al frente en la consola.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	Esperando al anfitrión SSH… Volver a este equipo no cancela una solicitud.
 	What an import does	Qué hace la importación
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	Lo que marca el reloj de hardware del invitado en el próximo arranque desde disco. UTC sirve para Linux. Windows espera la hora local del host. Al reanudar un invitado pausado, BoxCraft ajusta su reloj desde este equipo si ejecuta qemu-guest-agent, y avisa si no. No se detecta la suspensión del host: ejecute después boxcraft-cli sync-time.
@@ -572,5 +582,6 @@
 	ZIP archive	Archivo ZIP
 	lab-a	lab-a
 	macOS from Apple	macOS de Apple
+	macOS guest	Invitado macOS
 	macOS restore image	Imagen de restauración de macOS
 	user@host or SSH alias	user@host o alias SSH

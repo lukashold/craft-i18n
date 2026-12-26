@@ -46,6 +46,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	Eine frühere Datenträgererstellung wurde unterbrochen. Stellen Sie den vorhandenen Datenträger wieder her, um ihn ohne Start der Maschine erneut anzuhängen.
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	Ein leerer Datenträger, den der Gast selbst partitioniert und formatiert. Hinzufügen oder Entfernen erfolgt sofort bei ausgeschalteter Maschine. Beim Entfernen wird seine Datei endgültig gelöscht, zuvor müssen enthaltene Snapshots gelöscht werden. Eine 64-Bit-Maschine unterstützt 3 Datendatenträger, eine 32-Bit-Maschine oder eine mit IDE-Datenträgercontroller 1. Offline-Snapshots und Klone umfassen angehängte Datendatenträger, Appliance-Exporte nicht.
 	Answer the question above first.	Beantworten Sie zuerst die obige Frage.
+	App bundle ID (for example com.apple.TextEdit)	App-Bundle-ID (zum Beispiel com.apple.TextEdit)
 	App client closed.	Anwendungsclient geschlossen.
 	App client exited ({status}). Check the guest address, sign-in and application name.	Anwendungsclient beendet ({status}). Prüfen Sie Gastadresse, Anmeldung und Anwendungsnamen.
 	App windows	Anwendungsfenster
@@ -67,6 +68,7 @@
 	Automatic snapshots	Automatische Momentaufnahmen
 	Back	Zurück
 	Back to console	Zurück zur Konsole
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	„Zurück zur Konsole“ blendet die Anwendungsansicht aus. Wählen Sie „Anwendungsfenster“, um sie erneut anzuzeigen. Beim Schließen des separaten Fensters wird die Verbindung zum Hilfsprogramm getrennt.
 	Back to this computer	Zurück zu diesem Computer
 	Before updates	Vor Updates
 	Boot installer uses the attached ISO and writable disk.	Der Installationsstart nutzt die eingelegte ISO und den beschreibbaren Datenträger.
@@ -128,6 +130,7 @@
 	Copy the remaining commands	Verbleibende Befehle kopieren
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	Kopiert virtuelle Datenträger und Maschineneinstellungen in eine unabhängige Maschine. Portweiterleitungsregeln, freigegebene Ordner und TPM-Zustand bleiben beim Original.
 	Copying the virtual disk…	Virtueller Datenträger wird kopiert…
+	Could not open the guest app window.	Das Gast-Anwendungsfenster konnte nicht geöffnet werden.
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	Erstellen Sie eine Maschine, laden Sie ein Betriebssystem herunter oder übernehmen Sie eine Maschine aus VirtualBox oder VMware.
 	Create an empty disk now and attach an installer later. The machine will stay powered off.	Erstellen Sie jetzt einen leeren Datenträger und fügen Sie später ein Installationsmedium hinzu. Die Maschine bleibt ausgeschaltet.
 	Create an encrypted disk	Verschlüsselten Datenträger erstellen
@@ -206,6 +209,7 @@
 	Guest CPU activity	CPU-Aktivität des Gasts
 	Guest account	Gastkonto
 	Guest agent	Gast-Agent
+	Guest app	Gastanwendung
 	Guest app windows	Gast-Anwendungsfenster
 	Guest host or IPv4 address	Gast-Host oder IPv4-Adresse
 	Guest label	Gastbezeichnung
@@ -244,6 +248,7 @@
 	Inspect a virtual appliance	Virtuelle Appliance untersuchen
 	Inspect appliance	Appliance untersuchen
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	Installieren Sie Xpra auf beiden Computern. Prüfen Sie zuerst den SSH-Host-Schlüssel und richten Sie die Schlüsselauthentifizierung ein. Lassen Sie die Anwendung leer, um sich mit einer einzelnen vorhandenen Sitzung zu verbinden.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	Installieren Sie boxcraft-window im Gast und prüfen Sie die SSH-Schlüsselauthentifizierung. Verwenden Sie denselben Gast wie in dieser Konsole. Das vorderste Fenster wird vom Hauptbildschirm angezeigt, einschließlich aller darüberliegenden Inhalte.
 	Install command	Installationsbefehl
 	Installation	Installation
 	Installer file	Installationsdatei
@@ -472,6 +477,7 @@
 	Source code offer	Quellcode-Angebot
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA ist die kompatible Wahl für Gäste ohne VirtIO-Anzeigetreiber. Gast an Fenster anpassen benötigt VirtIO. Automatisch weist 64-Bit-Gästen VirtIO und 32-Bit-Gästen Standard VGA zu. VirtIO 3D zeichnet OpenGL des Gasts und mit der zweiten 3D-Auswahl Vulkan auf einer GPU dieses Computers. Die Einstellung gilt beim nächsten Start.
 	Start VM boots from this disk and keeps changes.	„VM starten“ startet von diesem Datenträger und speichert Änderungen.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	Starten Sie XQuartz und installieren Sie FreeRDP 3 über Homebrew. Geben Sie den Alias der veröffentlichten Anwendung ohne die vorangestellten Schrägstriche ein.
 	Start from ISO	Von ISO starten
 	Start in background	Im Hintergrund starten
 	Start in background (no console)	Im Hintergrund starten (ohne Konsole)
@@ -530,6 +536,7 @@
 	Trusted Platform Module	Trusted Platform Module
 	Try again	Erneut versuchen
 	Turn off	Ausschalten
+	Turn off Hold pointer in guest to use a Mac app window.	Deaktivieren Sie „Zeiger im Gast halten“, um ein Mac-Anwendungsfenster zu verwenden.
 	Turn on Remote Login (SSH) in the guest	Remote-Anmeldung (SSH) im Gast aktivieren
 	Type clipboard text	Zwischenablagetext eingeben
 	Type text	Text eingeben
@@ -541,6 +548,7 @@
 	Use BoxCraft on another computer over SSH.	Verwenden Sie BoxCraft auf einem anderen Computer über SSH.
 	Use Linux guest	Linux-Gast verwenden
 	Use Windows guest	Windows-Gast verwenden
+	Use macOS guest	macOS-Gast verwenden
 	Use the default library	Standardbibliothek verwenden
 	Use up to 256 characters on one line. Leave it empty to clear the description.	Verwenden Sie höchstens 256 Zeichen in einer Zeile. Leer lassen, um die Beschreibung zu löschen.
 	VDI disk (.vdi)	VDI-Datenträger (.vdi)
@@ -560,6 +568,8 @@
 	Virtualization available	Virtualisierung verfügbar
 	Virtualization unavailable	Virtualisierung nicht verfügbar
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Warten Sie, bis die Gastfenster erscheinen. Sie können BoxCraft minimieren oder zur Konsole zurückkehren und weiterarbeiten.
+	Waiting for a matching guest display size.	Warten auf eine passende Größe der Gastanzeige.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Warten auf die Mac-Anwendung. Prüfen Sie das Hilfsprogramm im Gast und bringen Sie die Anwendung in der Konsole in den Vordergrund.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	Warten auf den SSH-Host… Die Rückkehr zu diesem Computer bricht eine Anfrage nicht ab.
 	What an import does	Was beim Import geschieht
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	Der Wert der Hardwareuhr des Gasts beim nächsten Start vom Datenträger. UTC eignet sich für Linux-Gäste. Windows-Gäste erwarten lokale Host-Zeit. Beim Fortsetzen eines angehaltenen Gasts stellt BoxCraft dessen Uhr nach diesem Computer, wenn qemu-guest-agent läuft, und meldet es andernfalls. Host-Ruhezustand wird nicht erkannt: Führen Sie danach boxcraft-cli sync-time aus.
@@ -573,5 +583,6 @@
 	ZIP archive	ZIP-Archiv
 	lab-a	lab-a
 	macOS from Apple	macOS von Apple
+	macOS guest	macOS-Gast
 	macOS restore image	macOS-Wiederherstellungsabbild
 	user@host or SSH alias	user@host oder SSH-Alias

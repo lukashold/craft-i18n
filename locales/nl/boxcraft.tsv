@@ -47,6 +47,7 @@
 	An earlier disk creation was interrupted. Recover the existing disk to reattach it without starting the machine.	Een eerdere schijfaanmaak is onderbroken. Herstel de bestaande schijf om deze opnieuw te koppelen zonder de machine te starten.
 	An empty disk the guest partitions and formats itself. Adding or removing one happens at once, while the machine is powered off. Removing a disk deletes its file for good and requires deleting snapshots that include it first. A 64-bit machine takes 3 data disks, and a 32-bit machine or one with an IDE disk controller takes 1. Offline snapshots and clones cover attached data disks; appliance exports do not.	Een lege schijf die de gast zelf partitioneert en formatteert. Toevoegen of verwijderen gebeurt meteen terwijl de machine uit staat. Verwijderen wist het bestand voorgoed en vereist dat u eerst snapshots met die schijf verwijdert. Een 64-bits machine ondersteunt 3 gegevensschijven, een 32-bits machine of een machine met IDE-controller 1. Offlinesnapshots en klonen omvatten gekoppelde gegevensschijven, appliance-exporten niet.
 	Answer the question above first.	Beantwoord eerst de bovenstaande vraag.
+	App bundle ID (for example com.apple.TextEdit)	App-bundle-ID (bijvoorbeeld com.apple.TextEdit)
 	App client closed.	Toepassingsclient gesloten.
 	App client exited ({status}). Check the guest address, sign-in and application name.	Toepassingsclient gestopt ({status}). Controleer het gastadres, de aanmelding en de toepassingsnaam.
 	App windows	Toepassingsvensters
@@ -68,6 +69,7 @@
 	Automatic snapshots	Automatische momentopnamen
 	Back	Terug
 	Back to console	Terug naar console
+	Back to console hides the app view. Choose App windows to show it again. Closing the separate window disconnects the helper.	Terug naar console verbergt de appweergave. Kies Toepassingsvensters om deze weer te tonen. Het afzonderlijke venster sluiten verbreekt de verbinding met het hulpprogramma.
 	Back to this computer	Terug naar deze computer
 	Before updates	Vóór updates
 	Boot installer uses the attached ISO and writable disk.	Het installatieprogramma gebruikt de gekoppelde ISO en beschrijfbare schijf.
@@ -129,6 +131,7 @@
 	Copy the remaining commands	Resterende opdrachten kopiëren
 	Copy the virtual disks and machine settings into an independent machine. Port forwarding rules, shared folders and TPM state stay with the original.	Kopieert virtuele schijven en machine-instellingen naar een onafhankelijke machine. Poortdoorstuurregels, gedeelde mappen en TPM-toestand blijven bij het origineel.
 	Copying the virtual disk…	Virtuele schijf kopiëren…
+	Could not open the guest app window.	Het gasttoepassingsvenster kon niet worden geopend.
 	Create a machine, download an operating system, or bring a machine from VirtualBox or VMware.	Maak een machine, download een besturingssysteem of neem een machine over uit VirtualBox of VMware.
 	Create an empty disk now and attach an installer later. The machine will stay powered off.	Maak nu een lege schijf en koppel later een installatieprogramma. De machine blijft uitgeschakeld.
 	Create an encrypted disk	Een versleutelde schijf maken
@@ -206,6 +209,7 @@
 	Guest CPU activity	CPU-activiteit van gast
 	Guest account	Gastaccount
 	Guest agent	Gastagent
+	Guest app	Gasttoepassing
 	Guest app windows	Gasttoepassingsvensters
 	Guest host or IPv4 address	Gastheer of IPv4-adres van gast
 	Guest label	Gastlabel
@@ -244,6 +248,7 @@
 	Inspect a virtual appliance	Virtuele appliance inspecteren
 	Inspect appliance	Virtuele appliance inspecteren
 	Install Xpra on both computers. Verify the SSH host key and configure key sign-in first. Leave the app blank to attach to a single existing session.	Installeer Xpra op beide computers. Controleer eerst de SSH-hostsleutel en configureer aanmelden met een sleutel. Laat de toepassing leeg om één bestaande sessie te verbinden.
+	Install boxcraft-window in the guest and verify SSH key sign-in. Use the same guest as this console. The front window is shown from the main display, including anything covering it.	Installeer boxcraft-window in de gast en controleer aanmelden met een SSH-sleutel. Gebruik dezelfde gast als deze console. Het voorste venster wordt vanaf het hoofdscherm getoond, inclusief alles wat eroverheen ligt.
 	Install command	Installatieopdracht
 	Installation	Installatie
 	Installer file	Installatiebestand
@@ -474,6 +479,7 @@
 	Source code offer	Broncodeaanbod
 	Standard VGA is the compatible choice for guests without a VirtIO display driver. Resize guest to window needs VirtIO. Automatic gives 64-bit guests VirtIO and 32-bit guests Standard VGA. VirtIO 3D draws the guest's OpenGL, and Vulkan with the second 3D choice, on a GPU of this computer. The setting applies at the next start.	Standard VGA is de compatibele keuze voor gasten zonder VirtIO-weergavedriver. Gast aan venster aanpassen vereist VirtIO. Automatisch geeft 64-bits gasten VirtIO en 32-bits gasten Standard VGA. VirtIO 3D tekent OpenGL van de gast, en Vulkan met de tweede 3D-keuze, op een GPU van deze computer. Geldt bij de volgende start.
 	Start VM boots from this disk and keeps changes.	VM starten start vanaf deze schijf en bewaart wijzigingen.
+	Start XQuartz and install Homebrew FreeRDP 3. Enter the published app alias without the leading bars.	Start XQuartz en installeer FreeRDP 3 via Homebrew. Voer de alias van de gepubliceerde app in zonder de voorloopstrepen.
 	Start from ISO	Vanaf ISO starten
 	Start in background	Op de achtergrond starten
 	Start in background (no console)	Op de achtergrond starten (zonder console)
@@ -532,6 +538,7 @@
 	Trusted Platform Module	Trusted Platform Module
 	Try again	Opnieuw proberen
 	Turn off	Uitschakelen
+	Turn off Hold pointer in guest to use a Mac app window.	Schakel Aanwijzer in gast houden uit om een Mac-appvenster te gebruiken.
 	Turn on Remote Login (SSH) in the guest	Extern aanmelden (SSH) in de gast inschakelen
 	Type clipboard text	Klembordtekst typen
 	Type text	Tekst typen
@@ -543,6 +550,7 @@
 	Use BoxCraft on another computer over SSH.	Gebruik BoxCraft op een andere computer via SSH.
 	Use Linux guest	Linux-gast gebruiken
 	Use Windows guest	Windows-gast gebruiken
+	Use macOS guest	macOS-gast gebruiken
 	Use the default library	Standaardbibliotheek gebruiken
 	Use up to 256 characters on one line. Leave it empty to clear the description.	Gebruik maximaal 256 tekens op één regel. Laat leeg om de beschrijving te wissen.
 	VDI disk (.vdi)	VDI-schijf (.vdi)
@@ -562,6 +570,8 @@
 	Virtualization available	Virtualisatie beschikbaar
 	Virtualization unavailable	Virtualisatie niet beschikbaar
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Wacht tot de gastvensters verschijnen. U kunt BoxCraft minimaliseren of terugkeren naar de console en verder werken.
+	Waiting for a matching guest display size.	Wachten op een overeenkomende grootte van het gastscherm.
+	Waiting for the Mac app. Check the guest helper and bring the app to the front in the console.	Wachten op de Mac-app. Controleer het hulpprogramma van de gast en breng de app in de console naar voren.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	Wachten op SSH-host… Terugkeren naar deze computer annuleert geen verzoek.
 	What an import does	Wat importeren doet
 	What the guest's hardware clock reads at the next start from disk. UTC suits Linux guests. Windows guests expect host local time. When a paused guest is resumed, BoxCraft sets its clock from this computer if the guest runs qemu-guest-agent, and says so when it does not. A host sleep is not detected: run boxcraft-cli sync-time afterwards.	Wat de hardwareklok van de gast aangeeft bij de volgende schijfstart. UTC past bij Linux. Windows verwacht lokale hosttijd. Bij hervatten zet BoxCraft de klok van een gepauzeerde gast gelijk aan deze computer als qemu-guest-agent draait, en meldt het als dat niet zo is. Hostslaap wordt niet gedetecteerd: voer daarna boxcraft-cli sync-time uit.
@@ -575,5 +585,6 @@
 	ZIP archive	ZIP-archief
 	lab-a	lab-a
 	macOS from Apple	macOS van Apple
+	macOS guest	macOS-gast
 	macOS restore image	macOS-herstelimage
 	user@host or SSH alias	user@host of SSH-alias
