@@ -18,6 +18,7 @@
 	Add a random number generator
 	Add an existing machine or disk
 	Add data disk
+	Add existing
 	Add folder…
 	Add rule
 	Add the guest agent channel
@@ -88,6 +89,7 @@
 	Choose for a machine
 	Choose parent folder for guest folder
 	Choose the firmware the disk was installed with. The other will not find its boot loader.
+	Choose the hardware and an installer yourself.
 	Choose this disc for a machine
 	Choose what the guest joins. A Bridged guest without one does not start.
 	Choose where the new library file goes
@@ -108,6 +110,7 @@
 	Copy GPU driver to guest
 	Copy command
 	Copy commands
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.
 	Copy install command
 	Copy log
 	Copy the remaining commands
@@ -150,6 +153,7 @@
 	Disks and media
 	Download ISO
 	Download ISO…
+	Download an OS
 	Download an operating system
 	Downloaded only
 	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.
@@ -281,6 +285,7 @@
 	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.
 	New Machine…
 	New library…
+	New machine
 	New machine name
 	New machines
 	New snapshot
@@ -299,6 +304,7 @@
 	No guest runs in this window.
 	No machines attached.
 	No matching installers. Change the search or the filters.
+	No matching machines
 	No model credits were built into this copy.
 	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.
 	No ports forwarded.
@@ -334,6 +340,7 @@
 	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.
 	Open Microsoft's download page
 	Open another library…
+	Open appliance
 	Open application
 	Open the setup guide
 	Optical drive
@@ -341,6 +348,7 @@
 	Optional for this boot only. Selected devices leave the host and become accessible to the guest.
 	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.
 	Persistent storage
+	Pick an installer from the catalog. Pinned images are verified.
 	Play guest sound on this computer
 	Popular only
 	Port
@@ -353,6 +361,7 @@
 	Power off…
 	Preferences category
 	Preferences file
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.
 	Preview only. Files and signatures have not been verified.
 	Published application alias
 	Put every preference back to its default?
@@ -459,6 +468,7 @@
 	Stop typing
 	Support Bundle…
 	Support bundle contents
+	Support for this platform is planned.
 	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.
 	Suspend
 	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.
@@ -497,6 +507,7 @@
 	This machine is running in a separate native console.
 	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.
 	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.
+	This platform is not supported.
 	This provider reports definitions but not live VM state.
 	This removes the network definition from this library and cannot be undone.
 	This setting takes effect on the next disk boot. Live ISO sessions are offline.
@@ -514,6 +525,7 @@
 	USB and GPU devices of this computer
 	Unattended setup
 	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.
+	Use BoxCraft on another computer over SSH.
 	Use Linux guest
 	Use Windows guest
 	Use the default library
@@ -532,6 +544,8 @@
 	Virtual networks…
 	Virtual systems
 	VirtualBox machine (.vbox)
+	Virtualization available
+	Virtualization unavailable
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.
 	What an import does
@@ -542,6 +556,7 @@
 	Windows guest
 	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.
 	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.
+	Your machines will appear here.
 	ZIP archive
 	lab-a
 	macOS from Apple

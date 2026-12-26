@@ -30,6 +30,7 @@
 	Add a random number generator	添加随机数生成器
 	Add an existing machine or disk	添加现有虚拟机或磁盘
 	Add data disk	添加数据磁盘
+	Add existing	添加现有项
 	Add folder…	添加文件夹…
 	Add rule	添加规则
 	Add the guest agent channel	添加客户机代理通道
@@ -100,6 +101,7 @@
 	Choose for a machine	为虚拟机选择
 	Choose parent folder for guest folder	选择客户机文件夹的父文件夹
 	Choose the firmware the disk was installed with. The other will not find its boot loader.	选择安装磁盘时使用的固件。另一种固件无法找到其引导加载程序。
+	Choose the hardware and an installer yourself.	自行选择硬件和安装程序。
 	Choose this disc for a machine	为虚拟机选择此光盘
 	Choose what the guest joins. A Bridged guest without one does not start.	选择客户机要加入的网络。桥接客户机未选择网络时无法启动。
 	Choose where the new library file goes	选择新库文件的位置
@@ -120,6 +122,7 @@
 	Copy GPU driver to guest	将 GPU 驱动程序复制到客户机
 	Copy command	复制命令
 	Copy commands	复制命令
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	复制 VirtualBox 或 VMware 虚拟机，或 VDI、VHD、VMDK 磁盘。原件保持不变。
 	Copy install command	复制安装命令
 	Copy log	复制日志
 	Copy the remaining commands	复制剩余命令
@@ -162,6 +165,7 @@
 	Disks and media	磁盘和介质
 	Download ISO	下载 ISO
 	Download ISO…	下载 ISO…
+	Download an OS	下载操作系统
 	Download an operating system	下载操作系统
 	Downloaded only	仅已下载
 	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	驱动器 A：用于软盘上的安装程序和启动盘。支持 160 KB 至 2.88 MB 的标准大小原始映像。除非允许写入，否则写保护。保存时生效并在本机记住。软盘优先于磁盘启动，安装完成后请移除。客户机运行时可从控制台 Devices 菜单更换或弹出软盘。
@@ -293,6 +297,7 @@
 	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	不会保存。BoxCraft 每次启动后都会重新询问。请使用未在其他地方使用的口令。
 	New Machine…	新建虚拟机…
 	New library…	新建库…
+	New machine	新建虚拟机
 	New machine name	新虚拟机名称
 	New machines	新虚拟机
 	New snapshot	新建快照
@@ -311,6 +316,7 @@
 	No guest runs in this window.	此窗口中没有运行客户机。
 	No machines attached.	没有关联的虚拟机。
 	No matching installers. Change the search or the filters.	没有匹配的安装程序。请更改搜索或筛选条件。
+	No matching machines	没有匹配的虚拟机
 	No model credits were built into this copy.	此副本未内置模型致谢。
 	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	此库中尚无命名虚拟网络。打开 File → Virtual networks… 创建一个。
 	No ports forwarded.	没有转发端口。
@@ -346,6 +352,7 @@
 	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	只有本机可通过这些端口访问客户机。实时 ISO 和引导设置从不使用这些端口。
 	Open Microsoft's download page	打开 Microsoft 下载页面
 	Open another library…	打开其他库…
+	Open appliance	打开虚拟设备
 	Open application	打开应用
 	Open the setup guide	打开设置指南
 	Optical drive	光驱
@@ -353,6 +360,7 @@
 	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	仅对本次启动可选。选中的设备会脱离主机并供客户机访问。
 	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	可选。在 Arm64 上，标签决定磁盘设备：以 Windows 开头的标签会使用 NVMe 磁盘和 USB 光盘驱动器，Windows 有相应驱动；其他标签使用 VirtIO。
 	Persistent storage	持久存储
+	Pick an installer from the catalog. Pinned images are verified.	从目录中选择安装程序。预先指定的映像会经过验证。
 	Play guest sound on this computer	在此计算机上播放客户机声音
 	Popular only	仅热门
 	Port	端口
@@ -365,6 +373,7 @@
 	Power off…	关机…
 	Preferences category	偏好设置类别
 	Preferences file	偏好设置文件
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	导入前预览从 VirtualBox 或 VMware 导出的 OVF 或 OVA。
 	Preview only. Files and signatures have not been verified.	仅供预览。文件和签名尚未验证。
 	Published application alias	已发布应用的别名
 	Put every preference back to its default?	将所有偏好设置恢复为默认值？
@@ -471,6 +480,7 @@
 	Stop typing	停止输入
 	Support Bundle…	支持包…
 	Support bundle contents	支持包内容
+	Support for this platform is planned.	计划支持此平台。
 	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	支持的磁盘：未压缩 raw 或单个独立的流优化 VMDK。
 	Suspend	挂起
 	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	已挂起：客户机内存保存在其文件夹中。恢复会从停止处继续。需恢复并关机或丢弃保存的状态后，才能更改设置和磁盘。
@@ -509,6 +519,7 @@
 	This machine is running in a separate native console.	此虚拟机正在单独的原生控制台中运行。
 	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	此虚拟机正在运行。移除会先断电，未保存的工作将丢失，客户机磁盘可能损坏。
 	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	此虚拟机的远程显示已保存。输入密码以在本次会话中打开，或不使用它继续，此时不会监听。
+	This platform is not supported.	不支持此平台。
 	This provider reports definitions but not live VM state.	此提供程序会报告定义，但不报告虚拟机实时状态。
 	This removes the network definition from this library and cannot be undone.	这会从此库中移除网络定义，且无法撤销。
 	This setting takes effect on the next disk boot. Live ISO sessions are offline.	此设置在下次从磁盘启动时生效。实时 ISO 会话离线运行。
@@ -526,6 +537,7 @@
 	USB and GPU devices of this computer	此计算机的 USB 和 GPU 设备
 	Unattended setup	无人值守设置
 	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	BoxCraft Nightly 禁用更新检查和自更新，因此不会读取或更改稳定版更新锁定项。
+	Use BoxCraft on another computer over SSH.	通过 SSH 在另一台计算机上使用 BoxCraft。
 	Use Linux guest	使用 Linux 客户机
 	Use Windows guest	使用 Windows 客户机
 	Use the default library	使用默认库
@@ -544,6 +556,8 @@
 	Virtual networks…	虚拟网络…
 	Virtual systems	虚拟系统
 	VirtualBox machine (.vbox)	VirtualBox 虚拟机 (.vbox)
+	Virtualization available	虚拟化可用
+	Virtualization unavailable	虚拟化不可用
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	请等待客户机窗口出现。您可以最小化 BoxCraft 或返回控制台继续工作。
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	正在等待 SSH 主机… 返回此计算机不会取消请求。
 	What an import does	导入的作用
@@ -554,6 +568,7 @@
 	Windows guest	Windows 客户机
 	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	为其他程序或计算机写出此关机虚拟机的副本。虚拟机及其磁盘保持原样。
 	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	您可以在此检查此设备。桌面版可在 Linux x86-64 和 Apple 芯片 Mac 上导入设备。在 QEMU 运行磁盘的平台上，boxcraft-cli import-appliance 可在本机导入它。
+	Your machines will appear here.	您的虚拟机将显示在这里。
 	ZIP archive	ZIP 归档
 	lab-a	lab-a
 	macOS from Apple	Apple 的 macOS

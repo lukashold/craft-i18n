@@ -30,6 +30,7 @@
 	Add a random number generator	Ajouter un générateur de nombres aléatoires
 	Add an existing machine or disk	Ajouter une machine ou un disque existant
 	Add data disk	Ajouter un disque de données
+	Add existing	Ajouter un élément existant
 	Add folder…	Ajouter un dossier…
 	Add rule	Ajouter une règle
 	Add the guest agent channel	Ajouter le canal de l’agent invité
@@ -100,6 +101,7 @@
 	Choose for a machine	Choisir pour une machine
 	Choose parent folder for guest folder	Choisir le dossier parent du dossier invité
 	Choose the firmware the disk was installed with. The other will not find its boot loader.	Choisissez le micrologiciel utilisé lors de l’installation du disque. L’autre ne trouvera pas son chargeur de démarrage.
+	Choose the hardware and an installer yourself.	Choisissez vous-même le matériel et un programme d’installation.
 	Choose this disc for a machine	Choisir ce disque pour une machine
 	Choose what the guest joins. A Bridged guest without one does not start.	Choisissez ce que rejoint le système invité. Sans cela, un invité en mode pont ne démarre pas.
 	Choose where the new library file goes	Choisir l’emplacement du nouveau fichier de bibliothèque
@@ -120,6 +122,7 @@
 	Copy GPU driver to guest	Copier le pilote GPU dans le système invité
 	Copy command	Copier la commande
 	Copy commands	Copier les commandes
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	Copiez une machine VirtualBox ou VMware, ou un disque VDI, VHD ou VMDK. L’original reste inchangé.
 	Copy install command	Copier la commande d’installation
 	Copy log	Copier le journal
 	Copy the remaining commands	Copier les commandes restantes
@@ -162,6 +165,7 @@
 	Disks and media	Disques et supports
 	Download ISO	Télécharger une image ISO
 	Download ISO…	Télécharger une image ISO…
+	Download an OS	Télécharger un système d’exploitation
 	Download an operating system	Télécharger un système d’exploitation
 	Downloaded only	Téléchargés uniquement
 	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	Lecteur A : pour les programmes d’installation et disquettes de démarrage. Image brute de taille standard, de 160 KB à 2,88 MB. Protégée en écriture sauf autorisation. S’applique à l’enregistrement et reste mémorisée sur cet ordinateur. Une disquette démarre avant le disque, retirez-la après l’installation. Pendant l’exécution, changez ou éjectez la disquette dans le menu Périphériques de la console.
@@ -293,6 +297,7 @@
 	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	Jamais enregistré. BoxCraft le redemande après chaque démarrage. Utilisez-en un qui ne sert nulle part ailleurs.
 	New Machine…	Nouvelle machine…
 	New library…	Nouvelle bibliothèque…
+	New machine	Nouvelle machine
 	New machine name	Nom de la nouvelle machine
 	New machines	Nouvelles machines
 	New snapshot	Nouvel instantané
@@ -311,6 +316,7 @@
 	No guest runs in this window.	Aucun système invité ne fonctionne dans cette fenêtre.
 	No machines attached.	Aucune machine associée.
 	No matching installers. Change the search or the filters.	Aucun installateur correspondant. Modifiez la recherche ou les filtres.
+	No matching machines	Aucune machine correspondante
 	No model credits were built into this copy.	Cette copie ne contient pas de crédits de modèles.
 	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	Cette bibliothèque ne contient pas encore de réseaux virtuels nommés. Ouvrez Fichier → Réseaux virtuels… pour en créer un.
 	No ports forwarded.	Aucun port redirigé.
@@ -346,6 +352,7 @@
 	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	Seul cet ordinateur peut atteindre l’invité par ces ports. Les ISO en direct et la configuration guidée ne les utilisent jamais.
 	Open Microsoft's download page	Ouvrir la page de téléchargement de Microsoft
 	Open another library…	Ouvrir une autre bibliothèque…
+	Open appliance	Ouvrir une appliance
 	Open application	Ouvrir l’application
 	Open the setup guide	Ouvrir le guide de configuration
 	Optical drive	Lecteur optique
@@ -353,6 +360,7 @@
 	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	Facultatif pour ce démarrage seulement. Les périphériques choisis quittent l’hôte et deviennent accessibles à l’invité.
 	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	Facultatif. Sur Arm64, le nom choisit les périphériques de disque : s’il commence par Windows, il obtient un disque NVMe et un lecteur de disque USB, pour lesquels Windows a des pilotes, sinon VirtIO.
 	Persistent storage	Stockage persistant
+	Pick an installer from the catalog. Pinned images are verified.	Choisissez un programme d’installation dans le catalogue. Les images référencées sont vérifiées.
 	Play guest sound on this computer	Lire le son invité sur cet ordinateur
 	Popular only	Populaires uniquement
 	Port	Port
@@ -365,6 +373,7 @@
 	Power off…	Éteindre…
 	Preferences category	Catégorie de préférences
 	Preferences file	Fichier de préférences
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	Prévisualisez un fichier OVF ou OVA exporté de VirtualBox ou VMware avant de l’importer.
 	Preview only. Files and signatures have not been verified.	Aperçu uniquement. Les fichiers et signatures n’ont pas été vérifiés.
 	Published application alias	Alias de l’application publiée
 	Put every preference back to its default?	Rétablir toutes les préférences par défaut ?
@@ -471,6 +480,7 @@
 	Stop typing	Arrêter la saisie
 	Support Bundle…	Dossier d’assistance…
 	Support bundle contents	Contenu du dossier d’assistance
+	Support for this platform is planned.	La prise en charge de cette plateforme est prévue.
 	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	Disques pris en charge : RAW non compressé ou VMDK autonome optimisé pour le flux.
 	Suspend	Suspendre
 	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	Suspendu : la mémoire de l’invité est enregistrée dans son dossier. Reprendre continue là où il s’est arrêté. Les modifications de paramètres et de disque attendent qu’il soit repris et arrêté ou que son état enregistré soit abandonné.
@@ -509,6 +519,7 @@
 	This machine is running in a separate native console.	Cette machine fonctionne dans une console native séparée.
 	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	Cette machine fonctionne. La supprimer coupe d’abord l’alimentation : le travail non enregistré sera perdu et le disque invité peut être endommagé.
 	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	L’affichage distant de cette machine est enregistré. Saisissez le mot de passe pour l’ouvrir pour cette session, ou continuez sans lui et rien n’écoutera.
+	This platform is not supported.	Cette plateforme n’est pas prise en charge.
 	This provider reports definitions but not live VM state.	Ce fournisseur indique les définitions, mais pas l’état actuel des VM.
 	This removes the network definition from this library and cannot be undone.	Cela supprime la définition du réseau de cette bibliothèque et ne peut pas être annulé.
 	This setting takes effect on the next disk boot. Live ISO sessions are offline.	Ce réglage prend effet au prochain démarrage sur disque. Les sessions ISO autonomes sont hors ligne.
@@ -526,6 +537,7 @@
 	USB and GPU devices of this computer	Périphériques USB et GPU de cet ordinateur
 	Unattended setup	Configuration sans intervention
 	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	Les vérifications et mises à jour automatiques sont désactivées dans BoxCraft Nightly, qui ne lit ni ne modifie les versions de mise à jour stables épinglées.
+	Use BoxCraft on another computer over SSH.	Utilisez BoxCraft sur un autre ordinateur via SSH.
 	Use Linux guest	Utiliser un invité Linux
 	Use Windows guest	Utiliser un invité Windows
 	Use the default library	Utiliser la bibliothèque par défaut
@@ -544,6 +556,8 @@
 	Virtual networks…	Réseaux virtuels…
 	Virtual systems	Systèmes virtuels
 	VirtualBox machine (.vbox)	Machine VirtualBox (.vbox)
+	Virtualization available	Virtualisation disponible
+	Virtualization unavailable	Virtualisation indisponible
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Attendez l’apparition des fenêtres invitées. Vous pouvez réduire BoxCraft ou revenir à la console et continuer à travailler.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	En attente de l’hôte SSH… Revenir à cet ordinateur n’annule pas une demande.
 	What an import does	Effet de l’importation
@@ -554,6 +568,7 @@
 	Windows guest	Invité Windows
 	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	Écrit une copie de cette machine éteinte pour un autre programme ou ordinateur. La machine et son disque restent inchangés.
 	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	Vous pouvez inspecter cette appliance ici. Le bureau importe les appliances sous Linux x86-64 et sur les Mac Apple silicon. Là où QEMU exécute les disques, boxcraft-cli import-appliance l’importe sur cet ordinateur.
+	Your machines will appear here.	Vos machines apparaîtront ici.
 	ZIP archive	Archive ZIP
 	lab-a	lab-a
 	macOS from Apple	macOS d’Apple

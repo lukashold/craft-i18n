@@ -30,6 +30,7 @@
 	Add a random number generator	Willekeurige-getallengenerator toevoegen
 	Add an existing machine or disk	Bestaande machine of schijf toevoegen
 	Add data disk	Gegevensschijf toevoegen
+	Add existing	Bestaande toevoegen
 	Add folder…	Map toevoegen…
 	Add rule	Regel toevoegen
 	Add the guest agent channel	Gastagentkanaal toevoegen
@@ -101,6 +102,7 @@
 	Choose for a machine	Voor een machine kiezen
 	Choose parent folder for guest folder	Bovenliggende map voor gastmap kiezen
 	Choose the firmware the disk was installed with. The other will not find its boot loader.	Kies de firmware waarmee de schijf is geïnstalleerd. De andere vindt de bootloader niet.
+	Choose the hardware and an installer yourself.	Kies zelf de hardware en een installatieprogramma.
 	Choose this disc for a machine	Deze schijf voor een machine kiezen
 	Choose what the guest joins. A Bridged guest without one does not start.	Kies waarbij de gast aansluit. Een gast in bridgemodus start zonder die keuze niet.
 	Choose where the new library file goes	Locatie van nieuw bibliotheekbestand kiezen
@@ -121,6 +123,7 @@
 	Copy GPU driver to guest	GPU-stuurprogramma naar gast kopiëren
 	Copy command	Opdracht kopiëren
 	Copy commands	Opdrachten kopiëren
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	Kopieer een VirtualBox- of VMware-machine of een VDI-, VHD- of VMDK-schijf. Het origineel blijft ongewijzigd.
 	Copy install command	Installatieopdracht kopiëren
 	Copy log	Logboek kopiëren
 	Copy the remaining commands	Resterende opdrachten kopiëren
@@ -163,6 +166,7 @@
 	Disks and media	Schijven en media
 	Download ISO	ISO downloaden
 	Download ISO…	ISO downloaden…
+	Download an OS	Besturingssysteem downloaden
 	Download an operating system	Besturingssysteem downloaden
 	Downloaded only	Alleen gedownloade
 	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	Station A: voor installatie- en opstartdiskettes. Een onbewerkt image van standaardformaat, 160 KB tot 2,88 MB. Schrijfbeveiligd tenzij u schrijven toestaat. Geldt bij opslaan en wordt op deze computer onthouden. Een diskette start vóór de schijf, verwijder haar na de installatie. Wissel of verwijder de diskette tijdens het draaien via het menu Apparaten van de console.
@@ -295,6 +299,7 @@
 	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	Wordt nooit opgeslagen. BoxCraft vraagt er na elke start opnieuw om. Gebruik er een die u nergens anders gebruikt.
 	New Machine…	Nieuwe machine…
 	New library…	Nieuwe bibliotheek…
+	New machine	Nieuwe machine
 	New machine name	Nieuwe machinenaam
 	New machines	Nieuwe machines
 	New snapshot	Nieuwe momentopname
@@ -313,6 +318,7 @@
 	No guest runs in this window.	Er draait geen gast in dit venster.
 	No machines attached.	Geen machines gekoppeld.
 	No matching installers. Change the search or the filters.	Geen overeenkomende installatieprogramma’s. Wijzig de zoekopdracht of filters.
+	No matching machines	Geen overeenkomende machines
 	No model credits were built into this copy.	Deze kopie bevat geen modelvermeldingen.
 	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	Er zijn nog geen benoemde virtuele netwerken in deze bibliotheek. Open Bestand → Virtuele netwerken… om er een te maken.
 	No ports forwarded.	Geen poorten doorgestuurd.
@@ -348,6 +354,7 @@
 	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	Alleen deze computer kan de gast via deze poorten bereiken. Live-ISO en begeleide installatie gebruiken ze nooit.
 	Open Microsoft's download page	Downloadpagina van Microsoft openen
 	Open another library…	Andere bibliotheek openen…
+	Open appliance	Appliance openen
 	Open application	Toepassing openen
 	Open the setup guide	Installatiegids openen
 	Optical drive	Optisch station
@@ -355,6 +362,7 @@
 	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	Optioneel alleen voor deze start. Geselecteerde apparaten verlaten de host en worden toegankelijk voor de gast.
 	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	Optioneel. Op Arm64 bepaalt het label de schijfapparaten: begint het met Windows, dan krijgt het een NVMe-schijf en USB-schijfstation waarvoor Windows drivers heeft, anders VirtIO.
 	Persistent storage	Permanente opslag
+	Pick an installer from the catalog. Pinned images are verified.	Kies een installatieprogramma uit de catalogus. Vastgelegde images worden gecontroleerd.
 	Play guest sound on this computer	Gastgeluid op deze computer afspelen
 	Popular only	Alleen populaire
 	Port	Poort
@@ -367,6 +375,7 @@
 	Power off…	Uitschakelen…
 	Preferences category	Voorkeurencategorie
 	Preferences file	Voorkeurenbestand
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	Bekijk een uit VirtualBox of VMware geëxporteerd OVF- of OVA-bestand voordat u het importeert.
 	Preview only. Files and signatures have not been verified.	Alleen voorbeeld. Bestanden en handtekeningen zijn niet gecontroleerd.
 	Published application alias	Alias van gepubliceerde toepassing
 	Put every preference back to its default?	Alle voorkeuren op standaard zetten?
@@ -474,6 +483,7 @@
 	Stop typing	Stoppen met typen
 	Support Bundle…	Ondersteuningsbundel…
 	Support bundle contents	Inhoud van ondersteuningsbundel
+	Support for this platform is planned.	Ondersteuning voor dit platform is gepland.
 	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	Ondersteunde schijven: ongecomprimeerd raw of één zelfstandige stream-geoptimaliseerde VMDK.
 	Suspend	Onderbreken
 	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	Onderbroken: het geheugen van de gast staat in zijn map. Hervatten gaat verder waar hij stopte. Wijzigingen aan instellingen en schijf wachten tot hij hervat en afgesloten is of zijn opgeslagen toestand is verworpen.
@@ -512,6 +522,7 @@
 	This machine is running in a separate native console.	Deze machine draait in een afzonderlijke native console.
 	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	Deze machine draait. Verwijderen sluit eerst de stroom af: niet-opgeslagen werk gaat verloren en de gastschijf kan beschadigen.
 	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	De externe weergave van deze machine is opgeslagen. Voer het wachtwoord in om haar voor deze sessie te openen, of ga zonder verder en niets luistert.
+	This platform is not supported.	Dit platform wordt niet ondersteund.
 	This provider reports definitions but not live VM state.	Deze provider meldt definities maar geen actuele VM-status.
 	This removes the network definition from this library and cannot be undone.	Dit verwijdert de netwerkdefinitie uit deze bibliotheek en kan niet ongedaan worden gemaakt.
 	This setting takes effect on the next disk boot. Live ISO sessions are offline.	Deze instelling geldt bij de volgende schijfstart. Live-ISO-sessies zijn offline.
@@ -529,6 +540,7 @@
 	USB and GPU devices of this computer	USB- en GPU-apparaten van deze computer
 	Unattended setup	Onbeheerde installatie
 	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	Updatecontroles en zelfupdates staan uit in BoxCraft Nightly, zodat het stabiele updatevastzettingen nooit leest of wijzigt.
+	Use BoxCraft on another computer over SSH.	Gebruik BoxCraft op een andere computer via SSH.
 	Use Linux guest	Linux-gast gebruiken
 	Use Windows guest	Windows-gast gebruiken
 	Use the default library	Standaardbibliotheek gebruiken
@@ -547,6 +559,8 @@
 	Virtual networks…	Virtuele netwerken…
 	Virtual systems	Virtuele systemen
 	VirtualBox machine (.vbox)	VirtualBox-machine (.vbox)
+	Virtualization available	Virtualisatie beschikbaar
+	Virtualization unavailable	Virtualisatie niet beschikbaar
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	Wacht tot de gastvensters verschijnen. U kunt BoxCraft minimaliseren of terugkeren naar de console en verder werken.
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	Wachten op SSH-host… Terugkeren naar deze computer annuleert geen verzoek.
 	What an import does	Wat importeren doet
@@ -557,6 +571,7 @@
 	Windows guest	Windows-gast
 	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	Schrijft een kopie van deze uitgeschakelde machine voor een ander programma of computer. De machine en haar schijf blijven zoals ze zijn.
 	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	U kunt deze appliance hier inspecteren. Het bureaublad importeert appliances op Linux x86-64 en Macs met Apple silicon. Waar QEMU schijven draait, importeert boxcraft-cli import-appliance deze op deze computer.
+	Your machines will appear here.	Uw machines verschijnen hier.
 	ZIP archive	ZIP-archief
 	lab-a	lab-a
 	macOS from Apple	macOS van Apple

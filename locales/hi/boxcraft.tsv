@@ -30,6 +30,7 @@
 	Add a random number generator	यादृच्छिक संख्या जनरेटर जोड़ें
 	Add an existing machine or disk	मौजूदा मशीन या डिस्क जोड़ें
 	Add data disk	डेटा डिस्क जोड़ें
+	Add existing	मौजूदा जोड़ें
 	Add folder…	फ़ोल्डर जोड़ें…
 	Add rule	नियम जोड़ें
 	Add the guest agent channel	गेस्ट एजेंट चैनल जोड़ें
@@ -100,6 +101,7 @@
 	Choose for a machine	मशीन के लिए चुनें
 	Choose parent folder for guest folder	गेस्ट फ़ोल्डर के लिए मूल फ़ोल्डर चुनें
 	Choose the firmware the disk was installed with. The other will not find its boot loader.	वही फ़र्मवेयर चुनें जिससे डिस्क इंस्टॉल हुई थी। दूसरा उसका बूटलोडर नहीं ढूँढ पाएगा।
+	Choose the hardware and an installer yourself.	हार्डवेयर और इंस्टॉलर स्वयं चुनें।
 	Choose this disc for a machine	मशीन के लिए यह डिस्क चुनें
 	Choose what the guest joins. A Bridged guest without one does not start.	चुनें कि गेस्ट किससे जुड़े। इसके बिना ब्रिज मोड में गेस्ट शुरू नहीं होता।
 	Choose where the new library file goes	नई लाइब्रेरी फ़ाइल का स्थान चुनें
@@ -120,6 +122,7 @@
 	Copy GPU driver to guest	GPU ड्राइवर गेस्ट में कॉपी करें
 	Copy command	कमांड कॉपी करें
 	Copy commands	कमांड कॉपी करें
+	Copy in a VirtualBox or VMware machine, or a VDI, VHD or VMDK disk. The original stays as it is.	VirtualBox या VMware मशीन, या VDI, VHD या VMDK डिस्क कॉपी करें। मूल फ़ाइल नहीं बदलेगी।
 	Copy install command	इंस्टॉल कमांड कॉपी करें
 	Copy log	लॉग कॉपी करें
 	Copy the remaining commands	बाकी कमांड कॉपी करें
@@ -163,6 +166,7 @@
 	Disks and media	डिस्क और मीडिया
 	Download ISO	ISO डाउनलोड करें
 	Download ISO…	ISO डाउनलोड करें…
+	Download an OS	ऑपरेटिंग सिस्टम डाउनलोड करें
 	Download an operating system	ऑपरेटिंग सिस्टम डाउनलोड करें
 	Downloaded only	केवल डाउनलोड किए गए
 	Drive A: for installers and boot disks that come on floppies. A raw image of a standard size, from 160 KB to 2.88 MB. Write-protected unless you allow writing. It applies when you save and is remembered on this computer. A floppy in the drive boots before the disk, so remove it when the installer is done. While the guest runs, change or eject the disk from the console's Devices menu.	ड्राइव A: फ़्लॉपी पर इंस्टॉलर और बूट डिस्क के लिए। 160 KB से 2.88 MB तक मानक आकार की रॉ इमेज। लिखने की अनुमति न देने तक सुरक्षित। सहेजने पर लागू होता है और इस कंप्यूटर पर याद रखा जाता है। फ़्लॉपी डिस्क से पहले बूट होती है, इसलिए इंस्टॉल के बाद निकालें। अतिथि चलते समय कंसोल के Devices मेन्यू से फ़्लॉपी बदलें या निकालें।
@@ -294,6 +298,7 @@
 	Never saved. BoxCraft asks for it again after each start. Use one you use nowhere else.	कभी सहेजा नहीं जाता। BoxCraft हर शुरुआत के बाद फिर पूछता है। ऐसा पासफ़्रेज़ चुनें जो कहीं और इस्तेमाल न हो।
 	New Machine…	नई मशीन…
 	New library…	नई लाइब्रेरी…
+	New machine	नई मशीन
 	New machine name	नई मशीन का नाम
 	New machines	नई मशीनें
 	New snapshot	नया स्नैपशॉट
@@ -312,6 +317,7 @@
 	No guest runs in this window.	इस विंडो में कोई गेस्ट नहीं चल रहा है।
 	No machines attached.	कोई मशीन जुड़ी नहीं है।
 	No matching installers. Change the search or the filters.	कोई मेल खाता इंस्टॉलर नहीं है। खोज या फ़िल्टर बदलें।
+	No matching machines	कोई मेल खाती मशीन नहीं
 	No model credits were built into this copy.	इस कॉपी में मॉडल क्रेडिट शामिल नहीं हैं।
 	No named virtual networks exist in this library yet. Open File → Virtual networks… to create one.	इस लाइब्रेरी में अभी नामित वर्चुअल नेटवर्क नहीं हैं। एक बनाने के लिए File → Virtual networks… खोलें।
 	No ports forwarded.	कोई पोर्ट फ़ॉरवर्ड नहीं है।
@@ -347,6 +353,7 @@
 	Only this computer can reach the guest through these ports. Live ISO and guided setup never use them.	केवल यह कंप्यूटर इन पोर्ट से अतिथि तक पहुँच सकता है। लाइव ISO और निर्देशित सेटअप इनका उपयोग कभी नहीं करते।
 	Open Microsoft's download page	Microsoft का डाउनलोड पेज खोलें
 	Open another library…	दूसरी लाइब्रेरी खोलें…
+	Open appliance	वर्चुअल अप्लायंस खोलें
 	Open application	ऐप खोलें
 	Open the setup guide	सेटअप गाइड खोलें
 	Optical drive	ऑप्टिकल ड्राइव
@@ -354,6 +361,7 @@
 	Optional for this boot only. Selected devices leave the host and become accessible to the guest.	केवल इस बूट के लिए वैकल्पिक। चुने गए डिवाइस होस्ट से हटकर अतिथि के लिए सुलभ होते हैं।
 	Optional. On Arm64 the label chooses the disk devices: one that starts with Windows gets an NVMe disk and a USB disc drive, which Windows has drivers for, and any other gets VirtIO.	वैकल्पिक। Arm64 पर लेबल डिस्क डिवाइस चुनता है: Windows से शुरू होने पर NVMe डिस्क और USB डिस्क ड्राइव मिलती है, जिनके ड्राइवर Windows में हैं, अन्यथा VirtIO मिलता है।
 	Persistent storage	स्थायी स्टोरेज
+	Pick an installer from the catalog. Pinned images are verified.	कैटलॉग से इंस्टॉलर चुनें। निर्धारित इमेज सत्यापित की जाती हैं।
 	Play guest sound on this computer	गेस्ट की ध्वनि इस कंप्यूटर पर चलाएँ
 	Popular only	केवल लोकप्रिय
 	Port	पोर्ट
@@ -366,6 +374,7 @@
 	Power off…	बंद करें…
 	Preferences category	सेटिंग्स श्रेणी
 	Preferences file	सेटिंग्स फ़ाइल
+	Preview an OVF or OVA exported from VirtualBox or VMware before importing it.	आयात से पहले VirtualBox या VMware से निर्यात किए गए OVF या OVA का पूर्वावलोकन देखें।
 	Preview only. Files and signatures have not been verified.	केवल पूर्वावलोकन। फ़ाइलें और हस्ताक्षर सत्यापित नहीं किए गए हैं।
 	Published application alias	प्रकाशित ऐप का उपनाम
 	Put every preference back to its default?	सभी सेटिंग्स डिफ़ॉल्ट पर लौटाएँ?
@@ -472,6 +481,7 @@
 	Stop typing	टाइप करना रोकें
 	Support Bundle…	सहायता बंडल…
 	Support bundle contents	सहायता बंडल की सामग्री
+	Support for this platform is planned.	इस प्लेटफ़ॉर्म के लिए समर्थन की योजना है।
 	Supported disks: uncompressed raw or a single self-contained stream-optimized VMDK.	समर्थित डिस्क: असंपीड़ित raw या एक स्वतंत्र स्ट्रीम-अनुकूलित VMDK।
 	Suspend	निलंबित करें
 	Suspended: the guest's memory is saved in its folder. Resume continues where it stopped. Settings and disk changes wait until it has been resumed and shut down, or its saved state is discarded.	निलंबित: अतिथि की मेमोरी उसके फ़ोल्डर में सहेजी गई है। Resume वहीं से जारी रखता है जहाँ रुका था। सेटिंग और डिस्क बदलाव तब तक प्रतीक्षा करते हैं जब तक उसे फिर चलाकर बंद न किया जाए या सहेजी स्थिति छोड़ न दी जाए।
@@ -510,6 +520,7 @@
 	This machine is running in a separate native console.	यह मशीन अलग नेटिव कंसोल में चल रही है।
 	This machine is running. Removing it cuts power first: unsaved work will be lost and the guest disk may be damaged.	यह मशीन चल रही है। हटाने पर पहले बिजली कटती है: बिना सहेजा काम खो जाएगा और अतिथि डिस्क क्षतिग्रस्त हो सकती है।
 	This machine's remote display is saved. Enter the password to open it for this session, or continue without it and nothing will listen.	इस मशीन का रिमोट डिस्प्ले सहेजा गया है। इस सत्र के लिए खोलने हेतु पासवर्ड दें या इसके बिना जारी रखें और कुछ नहीं सुनेगा।
+	This platform is not supported.	यह प्लेटफ़ॉर्म समर्थित नहीं है।
 	This provider reports definitions but not live VM state.	यह प्रदाता परिभाषाएँ बताता है, पर लाइव VM स्थिति नहीं।
 	This removes the network definition from this library and cannot be undone.	इससे नेटवर्क परिभाषा लाइब्रेरी से हटेगी और इसे पूर्ववत नहीं किया जा सकता।
 	This setting takes effect on the next disk boot. Live ISO sessions are offline.	यह सेटिंग अगले डिस्क बूट पर लागू होगी। लाइव ISO सेशन ऑफ़लाइन हैं।
@@ -527,6 +538,7 @@
 	USB and GPU devices of this computer	इस कंप्यूटर के USB और GPU डिवाइस
 	Unattended setup	स्वचालित सेटअप
 	Update checks and self-updates are disabled in BoxCraft Nightly so it never reads or changes stable update pins.	BoxCraft Nightly में अपडेट जाँच और स्वचालित अपडेट बंद हैं, इसलिए यह स्थिर अपडेट पिन कभी पढ़ता या बदलता नहीं।
+	Use BoxCraft on another computer over SSH.	SSH से दूसरे कंप्यूटर पर BoxCraft इस्तेमाल करें।
 	Use Linux guest	Linux गेस्ट इस्तेमाल करें
 	Use Windows guest	Windows गेस्ट इस्तेमाल करें
 	Use the default library	डिफ़ॉल्ट लाइब्रेरी इस्तेमाल करें
@@ -545,6 +557,8 @@
 	Virtual networks…	वर्चुअल नेटवर्क…
 	Virtual systems	वर्चुअल सिस्टम
 	VirtualBox machine (.vbox)	VirtualBox मशीन (.vbox)
+	Virtualization available	वर्चुअलाइज़ेशन उपलब्ध है
+	Virtualization unavailable	वर्चुअलाइज़ेशन उपलब्ध नहीं है
 	Wait for the guest windows to appear. You can minimize BoxCraft or return to the console and keep working.	गेस्ट की विंडो दिखने तक प्रतीक्षा करें। आप BoxCraft को छोटा कर सकते हैं या कंसोल पर लौटकर काम जारी रख सकते हैं।
 	Waiting for the SSH host… Returning to this computer does not cancel a request.	SSH होस्ट की प्रतीक्षा है… इस कंप्यूटर पर लौटने से अनुरोध रद्द नहीं होता।
 	What an import does	आयात क्या करता है
@@ -555,6 +569,7 @@
 	Windows guest	Windows गेस्ट
 	Write a copy of this powered-off machine for another program or computer. The machine and its disk stay as they are.	इस बंद मशीन की प्रति दूसरे प्रोग्राम या कंप्यूटर के लिए लिखता है। मशीन और उसकी डिस्क वैसी ही रहती हैं।
 	You can inspect this appliance here. The desktop imports appliances on Linux x86-64 and on Apple silicon Macs. Where QEMU runs disks, boxcraft-cli import-appliance imports it on this computer.	आप इस अप्लायंस को यहाँ जाँच सकते हैं। डेस्कटॉप Linux x86-64 और Apple silicon Mac पर अप्लायंस आयात करता है। जहाँ QEMU डिस्क चलाता है, वहाँ boxcraft-cli import-appliance इसे इस कंप्यूटर पर आयात करता है।
+	Your machines will appear here.	आपकी मशीनें यहाँ दिखाई देंगी।
 	ZIP archive	ZIP आर्काइव
 	lab-a	lab-a
 	macOS from Apple	Apple का macOS
